@@ -74,6 +74,11 @@ class Measurement
         return $this;
     }
 
+    public function getFahrenheit(): float
+    {
+        return round((float) $this->celsius * 9 / 5 + 32, 2);
+    }
+
     public function getPressure(): ?int
     {
         return $this->pressure;
